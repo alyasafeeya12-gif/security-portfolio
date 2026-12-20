@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Prospects | Alya's Portfolio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #100B0D; color: #F3E9E5; line-height: 1.7; }
+
+header { background: #160D11; padding: 25px 8%; border-bottom: 1px solid #542033; }
+.nav-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.logo { color: #C66A83; font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.nav-label { color: #D0BEC2; font-size: 12px; letter-spacing: 3px; }
+.nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.nav-links a { color: #D0BEC2; text-decoration: none; font-size: 11px; padding: 9px 13px; border-radius: 5px; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { background: #721C35; color: white; }
+
+.container { width: 84%; max-width: 1100px; margin: auto; padding: 65px 0; }
+.tag { color: #C66A83; letter-spacing: 4px; font-size: 12px; margin-bottom: 12px; }
+h1 { font-size: 43px; line-height: 1.2; margin-bottom: 18px; }
+h1 span { color: #C66A83; }
+.intro { color: #D0BEC2; max-width: 650px; margin-bottom: 40px; }
+
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 30px; }
+
+.trend { background: #1B1216; border: 1px solid #39212A; border-radius: 16px; padding: 28px; transition: 0.3s; }
+.trend:hover { border-color: #C66A83; transform: translateY(-4px); }
+.num { font-size: 46px; font-weight: bold; color: #721C35; line-height: 1; }
+.trend h2 { color: #E6A1B2; font-size: 22px; margin: 6px 0 4px; }
+.trend .what { color: #A9949A; font-size: 14px; margin-bottom: 18px; }
+
+.label { color: #C66A83; font-size: 11px; letter-spacing: 3px; margin: 16px 0 8px; }
+
+.compare { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; }
+.box { border-radius: 10px; padding: 12px 14px; font-size: 14px; }
+.today { background: #100B0D; border: 1px solid #39212A; color: #A9949A; }
+.future { background: #35121F; border: 1px solid #713047; color: #F3E9E5; }
+.box small { display: block; font-size: 10px; letter-spacing: 2px; color: #C66A83; margin-bottom: 2px; }
+.arrow { color: #C66A83; font-size: 22px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: #100B0D; border: 1px solid #713047; color: #E6A1B2; border-radius: 30px; padding: 5px 14px; font-size: 13px; }
+
+.career-banner { background: linear-gradient(135deg, #35121F, #1C1015); border: 1px solid #713047; border-radius: 14px; padding: 30px; text-align: center; }
+.career-banner small { color: #C66A83; letter-spacing: 4px; font-size: 11px; }
+.career-banner h2 { color: #E6A1B2; font-size: 24px; margin: 8px 0; }
+.career-banner p { color: #D0BEC2; }
+
+footer { text-align: center; padding: 25px; background: #160D11; color: #A9949A; font-size: 12px; border-top: 1px solid #542033; }
+
+@media(max-width: 800px) {
+    h1 { font-size: 32px; }
+    .container { width: 90%; }
+    .nav-top { flex-direction: column; gap: 10px; }
+    .grid { grid-template-columns: 1fr; }
+    .compare { grid-template-columns: 1fr; }
+    .arrow { transform: rotate(90deg); text-align: center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html" class="active">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">LOOKING AHEAD</p>
+    <h1>Future <span>Prospects</span></h1>
+    <p class="intro">Two developments that will change how a Secure Software Developer works.</p>
+
+    <div class="grid">
+
+        <div class="trend">
+            <div class="num">01</div>
+            <h2>Artificial Intelligence</h2>
+            <p class="what">AI helps write code, and helps attackers too.</p>
+
+            <p class="label">HOW MY CAREER CHANGES</p>
+            <div class="compare">
+                <div class="box today"><small>TODAY</small>Write and trust my own code</div>
+                <div class="arrow">&rarr;</div>
+                <div class="box future"><small>FUTURE</small>Review and test AI-generated code</div>
+            </div>
+
+            <p class="label">NEW SKILLS TO LEARN</p>
+            <div class="chips">
+                <span class="chip">Secure code review</span>
+                <span class="chip">Automated security scanning</span>
+                <span class="chip">AI risks (prompt injection)</span>
+            </div>
+        </div>
+
+        <div class="trend">
+            <div class="num">02</div>
+            <h2>Zero Trust</h2>
+            <p class="what">Never trust a request, always verify it.</p>
+
+            <p class="label">HOW MY CAREER CHANGES</p>
+            <div class="compare">
+                <div class="box today"><small>TODAY</small>Inside the network means safe</div>
+                <div class="arrow">&rarr;</div>
+                <div class="box future"><small>FUTURE</small>Every API call is verified</div>
+            </div>
+
+            <p class="label">NEW SKILLS TO LEARN</p>
+            <div class="chips">
+                <span class="chip">OAuth2 &amp; JWT</span>
+                <span class="chip">Role-based access</span>
+                <span class="chip">Least privilege</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="career-banner">
+        <small>WHAT THIS MEANS FOR ME</small>
+        <h2>Keep Learning Security Alongside Code</h2>
+        <p>Secure code review and API authentication come first in my plan.</p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

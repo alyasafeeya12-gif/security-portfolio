@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Alya's Portfolio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #100B0D; color: #F3E9E5; line-height: 1.7; }
+
+header { background: #160D11; padding: 25px 8%; border-bottom: 1px solid #542033; }
+.nav-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.logo { color: #C66A83; font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.nav-label { color: #D0BEC2; font-size: 12px; letter-spacing: 3px; }
+.nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.nav-links a { color: #D0BEC2; text-decoration: none; font-size: 11px; padding: 9px 13px; border-radius: 5px; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { background: #721C35; color: white; }
+
+.container { width: 84%; max-width: 1100px; margin: auto; padding: 65px 0; }
+
+/* HERO */
+.hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; margin-bottom: 55px; }
+.tag { color: #C66A83; letter-spacing: 4px; font-size: 12px; margin-bottom: 12px; }
+h1 { font-size: 52px; line-height: 1.1; margin-bottom: 16px; }
+h1 span { color: #C66A83; }
+.role { color: #E6A1B2; font-size: 20px; margin-bottom: 14px; }
+.about { color: #D0BEC2; max-width: 520px; margin-bottom: 24px; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { text-decoration: none; padding: 12px 24px; border-radius: 30px; font-size: 13px; letter-spacing: 1px; transition: 0.3s; }
+.btn.main { background: #721C35; color: white; border: 1px solid #C66A83; }
+.btn.main:hover { background: #C66A83; color: #100B0D; }
+.btn.line { color: #E6A1B2; border: 1px solid #713047; }
+.btn.line:hover { background: #35121F; }
+
+.avatar-wrap { display: flex; justify-content: center; }
+.avatar { width: 250px; height: 250px; border-radius: 50%; background: linear-gradient(135deg, #721C35, #1C1015); border: 3px solid #C66A83; box-shadow: 0 0 45px rgba(198, 106, 131, 0.35); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.avatar span { font-size: 72px; font-weight: bold; color: #E6A1B2; letter-spacing: 4px; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+/* STATS */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 55px; }
+.stat { background: #1B1216; border: 1px solid #39212A; border-radius: 14px; padding: 22px 16px; text-align: center; transition: 0.3s; }
+.stat:hover { border-color: #C66A83; transform: translateY(-4px); }
+.stat b { display: block; font-size: 34px; color: #E6A1B2; line-height: 1.1; }
+.stat small { color: #A9949A; font-size: 11px; letter-spacing: 2px; }
+.stat.star { background: linear-gradient(135deg, #35121F, #1C1015); border-color: #713047; }
+
+.section-title { color: #E6A1B2; font-size: 22px; margin-bottom: 15px; }
+
+/* SKILLS */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 55px; }
+.chip { background: #1B1216; border: 1px solid #713047; color: #E6A1B2; border-radius: 30px; padding: 7px 16px; font-size: 13px; }
+
+/* EXPLORE */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 20px; }
+.card { display: block; background: #1B1216; border: 1px solid #39212A; border-radius: 14px; padding: 22px; text-decoration: none; transition: 0.3s; }
+.card:hover { border-color: #C66A83; transform: translateY(-4px); }
+.card .n { color: #721C35; font-size: 32px; font-weight: bold; line-height: 1; }
+.card h3 { color: #E6A1B2; font-size: 17px; margin: 6px 0 4px; }
+.card p { color: #A9949A; font-size: 13px; }
+
+.fill { background: #4A2A12; color: #FFD9A0; padding: 0 4px; border-radius: 3px; }
+
+footer { text-align: center; padding: 25px; background: #160D11; color: #A9949A; font-size: 12px; border-top: 1px solid #542033; }
+
+@media(max-width: 800px) {
+    h1 { font-size: 36px; }
+    .container { width: 90%; }
+    .nav-top { flex-direction: column; gap: 10px; }
+    .hero { grid-template-columns: 1fr; text-align: center; }
+    .about { margin-left: auto; margin-right: auto; }
+    .btns { justify-content: center; }
+    .avatar-wrap { order: -1; }
+    .avatar { width: 190px; height: 190px; }
+    .avatar span { font-size: 54px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .grid { grid-template-columns: 1fr; }
+    .chips { justify-content: center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html" class="active">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+        <div>
+            <p class="tag">HELLO, I'M</p>
+            <h1>Nur Alya <span>Safeeya</span></h1>
+            <p class="role">Aspiring Secure Software Developer</p>
+            <p class="about">
+                Computer Science (Internet Computing) student at UniSZA.
+                I love building web applications, and now I want to learn how to make them secure.
+            </p>
+            <div class="btns">
+                <a class="btn main" href="selected-career.html">MY CAREER CHOICE</a>
+                <a class="btn line" href="evidence.html">SEE EVIDENCE</a>
+            </div>
+        </div>
+
+        <div class="avatar-wrap">
+            <div class="avatar">
+                <span>NA</span>
+                <!-- To use your photo, delete the span above and use:
+                     <img src="images/alya.jpg" alt="Nur Alya Safeeya"> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stat star"><b>&#9733;</b><small>DEAN'S LIST</small></div>
+        <div class="stat"><b>Sem 5</b><small>BSc COMPUTER SCIENCE</small></div>
+        <div class="stat"><b>3</b><small>CAREERS EXPLORED</small></div>
+        <div class="stat"><b>3</b><small>LEADERSHIP ROLES</small></div>
+    </section>
+    <!-- Optional: mention the semester or CGPA, e.g. replace the star with the text "Dean's List" and add a line below -->
+    <p style="color:#A9949A; font-size:13px; margin-top:-38px; margin-bottom:55px; text-align:center;">
+        Dean's List recipient <span class="fill">[add the semester(s) or CGPA]</span>
+    </p>
+
+    <!-- SKILLS -->
+    <h2 class="section-title">What I Work With</h2>
+    <div class="chips">
+        <span class="chip">Java</span>
+        <span class="chip">PHP</span>
+        <span class="chip">Laravel</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">HTML / CSS</span>
+        <span class="chip">Git</span>
+        <span class="chip">Eclipse</span>
+        <span class="chip">VS Code</span>
+        <span class="chip">XAMPP</span>
+        <span class="chip">SOAP &amp; REST</span>
+    </div>
+
+    <!-- EXPLORE -->
+    <h2 class="section-title">Explore My Portfolio</h2>
+    <div class="grid">
+        <a class="card" href="academic.html"><div class="n">01</div><h3>Academic</h3><p>My studies, interests and experience</p></a>
+        <a class="card" href="career.html"><div class="n">02</div><h3>Careers</h3><p>Three security careers I explored</p></a>
+        <a class="card" href="selected-career.html"><div class="n">03</div><h3>Selected Career</h3><p>Why I chose Secure Software Developer</p></a>
+        <a class="card" href="future-prospects.html"><div class="n">04</div><h3>Future</h3><p>AI and Zero Trust</p></a>
+        <a class="card" href="skills.html"><div class="n">05</div><h3>Skills &amp; Gaps</h3><p>What I have and what I need</p></a>
+        <a class="card" href="development.html"><div class="n">06</div><h3>Development Plan</h3><p>My actions from January 2027</p></a>
+        <a class="card" href="reflection.html"><div class="n">07</div><h3>Reflection</h3><p>What I learned and my commitment</p></a>
+        <a class="card" href="evidence.html"><div class="n">08</div><h3>Evidence</h3><p>Job ads, projects and references</p></a>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

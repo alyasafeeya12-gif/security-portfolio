@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selected Career | Alya's Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100B0D;
+    color: #F3E9E5;
+    line-height: 1.7;
+}
+
+header {
+    background: #160D11;
+    padding: 25px 8%;
+    border-bottom: 1px solid #542033;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.logo {
+    color: #C66A83;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-label {
+    color: #D0BEC2;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #D0BEC2;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 9px 13px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #721C35;
+    color: white;
+}
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 0;
+}
+
+.tag {
+    color: #C66A83;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    color: #C66A83;
+}
+
+.intro {
+    color: #D0BEC2;
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.career-banner {
+    background: linear-gradient(135deg, #35121F, #1C1015);
+    border: 1px solid #713047;
+    border-radius: 14px;
+    padding: 35px;
+    margin-bottom: 35px;
+}
+
+.career-banner h2 {
+    color: #E6A1B2;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    color: #E6A1B2;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #1B1216;
+    border: 1px solid #39212A;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #C66A83;
+    margin-bottom: 10px;
+}
+
+.card p, .card li {
+    color: #D0BEC2;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.highlight {
+    color: #E6A1B2;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #160D11;
+    color: #A9949A;
+    font-size: 12px;
+    border-top: 1px solid #542033;
+}
+
+@media(max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .nav-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html" class="active">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">MY CAREER CHOICE</p>
+
+    <h1>My Selected <span>Career</span></h1>
+
+    <p class="intro">
+        After exploring different computing career pathways, I have chosen
+        Secure Software Developer as my preferred career. This career
+        combines software development with security practices to create
+        reliable and secure applications.
+    </p>
+
+    <section class="career-banner">
+        <p class="tag">CAREER PATHWAY</p>
+        <h2>Secure Software Developer</h2>
+        <p>
+            A Secure Software Developer designs, develops and maintains
+            software applications while ensuring that security is considered
+            throughout the development process.
+        </p>
+    </section>
+
+    <h2 class="section-title">01. Why I Chose This Career</h2>
+
+    <div class="card">
+        <p>
+            I chose this career because I am interested in software
+            development and learning how technology can be protected
+            from security threats. I want to develop applications that
+            are not only functional and user-friendly but also secure.
+        </p>
+        <br>
+        <p>
+            This career allows me to combine creativity in developing
+            software with the responsibility of protecting users and
+            their information.
+        </p>
+    </div>
+
+    <h2 class="section-title">02. Connection to My Interests</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Software Development</h3>
+            <p>
+                I am interested in creating websites and applications
+                and understanding how software works.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity</h3>
+            <p>
+                I want to understand security risks and learn how
+                to protect applications against cyber threats.
+            </p>
+        </div>
+    </div>
+
+    <h2 class="section-title">03. Connection to My Academic Background</h2>
+
+    <div class="card">
+        <p>
+            I am currently pursuing a
+            <span class="highlight">Bachelor of Computer Science
+            (Internet Computing)</span> at Universiti Sultan Zainal Abidin
+            (UniSZA).
+        </p>
+        <br>
+        <p>
+            My academic background provides a foundation for this career
+            through my learning in:
+        </p>
+        <br>
+        <ul>
+            <li>HTML and CSS for web development.</li>
+            <li>Basic PHP programming.</li>
+            <li>Database fundamentals.</li>
+            <li>Computer network and security concepts.</li>
+        </ul>
+        <br>
+        <p>
+            These areas can support my future learning in secure
+            application development.
+        </p>
+    </div>
+
+    <h2 class="section-title">04. Relevance to Network Security</h2>
+
+    <div class="card">
+        <p>
+            Network security is important in secure software development
+            because applications communicate through networks and may
+            handle sensitive user information.
+        </p>
+        <br>
+        <p>
+            Developers need to consider security when designing,
+            developing and maintaining applications.
+        </p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Secure Coding</h3>
+            <p>
+                Writing code that reduces common security weaknesses
+                and prevents vulnerabilities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Authentication</h3>
+            <p>
+                Ensuring that users are properly verified before
+                accessing an application.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Data Protection</h3>
+            <p>
+                Protecting sensitive information from unauthorized
+                access or exposure.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>API Security</h3>
+            <p>
+                Protecting communication between applications and
+                their services from unauthorized access.
+            </p>
+        </div>
+    </div>
+
+    <h2 class="section-title">05. Security Responsibilities</h2>
+
+    <div class="card">
+        <ul>
+            <li>Identify and reduce software security vulnerabilities.</li>
+            <li>Apply secure coding practices during development.</li>
+            <li>Protect user accounts and sensitive data.</li>
+            <li>Test applications to identify possible security weaknesses.</li>
+            <li>Maintain and improve application security.</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">My Career Goal</h2>
+
+    <div class="career-banner">
+        <h2>Building Software with Security in Mind</h2>
+        <p>
+            My goal is to improve my programming and cybersecurity
+            knowledge so that I can become a skilled Secure Software
+            Developer in the future.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

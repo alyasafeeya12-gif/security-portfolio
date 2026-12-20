@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Development Plan | Alya's Portfolio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100B0D;
+    color: #F3E9E5;
+    line-height: 1.7;
+}
+
+header {
+    background: #160D11;
+    padding: 25px 8%;
+    border-bottom: 1px solid #542033;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.logo { color: #C66A83; font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.nav-label { color: #D0BEC2; font-size: 12px; letter-spacing: 3px; }
+
+.nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+
+.nav-links a {
+    color: #D0BEC2;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 9px 13px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { background: #721C35; color: white; }
+
+.container { width: 84%; max-width: 1100px; margin: auto; padding: 65px 0; }
+
+.tag { color: #C66A83; letter-spacing: 4px; font-size: 12px; margin-bottom: 12px; }
+
+h1 { font-size: 43px; line-height: 1.2; margin-bottom: 18px; }
+h1 span { color: #C66A83; }
+
+.intro { color: #D0BEC2; max-width: 750px; margin-bottom: 35px; }
+
+.table-wrap { overflow-x: auto; margin-bottom: 35px; }
+
+table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: #1B1216;
+    border: 1px solid #39212A;
+    font-size: 14px;
+}
+
+th {
+    background: #721C35;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+td { padding: 12px; border-top: 1px solid #39212A; color: #D0BEC2; vertical-align: top; }
+td:first-child { color: #E6A1B2; font-weight: bold; }
+
+.career-banner {
+    background: linear-gradient(135deg, #35121F, #1C1015);
+    border: 1px solid #713047;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.career-banner h2 { color: #E6A1B2; font-size: 22px; margin-bottom: 10px; }
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #160D11;
+    color: #A9949A;
+    font-size: 12px;
+    border-top: 1px solid #542033;
+}
+
+@media(max-width: 700px) {
+    h1 { font-size: 32px; }
+    .container { width: 90%; }
+    .nav-top { flex-direction: column; gap: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html" class="active">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">MY ACTION PLAN</p>
+
+    <h1>Career Development <span>Plan</span></h1>
+
+    <p class="intro">
+        Each goal below closes a gap from my skills assessment and has
+        evidence I can show.
+    </p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>GOAL</th>
+                    <th>ACTION</th>
+                    <th>EXPECTED EVIDENCE</th>
+                    <th>TIMELINE</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Learn web security basics</td>
+                    <td>Complete the PortSwigger Web Security Academy path (injection, authentication, access control)</td>
+                    <td>Screenshots of completed labs and notes</td>
+                    <td>Jan to Feb 2027</td>
+                </tr>
+                <tr>
+                    <td>Secure my own API</td>
+                    <td>Add JWT authentication and input validation to my REST Student API</td>
+                    <td>GitHub repo with README and Postman tests</td>
+                    <td>Feb to Mar 2027</td>
+                </tr>
+                <tr>
+                    <td>Test an app for vulnerabilities</td>
+                    <td>Scan my Web4Life system with OWASP ZAP and fix the findings</td>
+                    <td>Scan report with before and after screenshots</td>
+                    <td>Mar to Apr 2027</td>
+                </tr>
+                <tr>
+                    <td>Understand network traffic</td>
+                    <td>Capture and compare HTTP and HTTPS traffic with Wireshark</td>
+                    <td>Short write-up with screenshots</td>
+                    <td>Apr 2027</td>
+                </tr>
+                <tr>
+                    <td>Earn a recognised credential</td>
+                    <td>Study for CompTIA Security+</td>
+                    <td>Exam booked, then certificate</td>
+                    <td>Within 12 months</td>
+                </tr>
+                <tr>
+                    <td>Build visibility</td>
+                    <td>Publish projects and this portfolio on GitHub and LinkedIn</td>
+                    <td>Public profile links</td>
+                    <td>Ongoing</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="career-banner">
+        <h2>First Action: January 2027</h2>
+        <p>I will start the PortSwigger Web Security Academy path to close my biggest gap, hands-on security experience.</p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

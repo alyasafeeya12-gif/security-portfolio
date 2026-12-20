@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills & Gaps | Alya's Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100B0D;
+    color: #F3E9E5;
+    line-height: 1.7;
+}
+
+header {
+    background: #160D11;
+    padding: 25px 8%;
+    border-bottom: 1px solid #542033;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.logo {
+    color: #C66A83;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-label {
+    color: #D0BEC2;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #D0BEC2;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 9px 13px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #721C35;
+    color: white;
+}
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 0;
+}
+
+.tag {
+    color: #C66A83;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    color: #C66A83;
+}
+
+.intro {
+    color: #D0BEC2;
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.career-banner {
+    background: linear-gradient(135deg, #35121F, #1C1015);
+    border: 1px solid #713047;
+    border-radius: 14px;
+    padding: 35px;
+    margin-bottom: 35px;
+}
+
+.career-banner h2 {
+    color: #E6A1B2;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    color: #E6A1B2;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: #1B1216;
+    border: 1px solid #39212A;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #C66A83;
+    margin-bottom: 10px;
+}
+
+.card p, .card li {
+    color: #D0BEC2;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 35px;
+}
+
+table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    background: #1B1216;
+    border: 1px solid #39212A;
+    font-size: 14px;
+}
+
+th {
+    background: #721C35;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #39212A;
+    color: #D0BEC2;
+    vertical-align: top;
+}
+
+td:first-child {
+    color: #E6A1B2;
+    font-weight: bold;
+}
+
+.fill {
+    background: #4A2A12;
+    color: #FFD9A0;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+.highlight {
+    color: #E6A1B2;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #160D11;
+    color: #A9949A;
+    font-size: 12px;
+    border-top: 1px solid #542033;
+}
+
+@media(max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .nav-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html" class="active">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">SELF ASSESSMENT</p>
+
+    <h1>Skills <span>&amp; Gaps</span></h1>
+
+    <p class="intro">
+        This section compares what I can do now with what a Secure Software
+        Developer needs. It shows my strengths, the evidence behind them
+        and the gaps I need to close.
+    </p>
+
+    <h2 class="section-title">01. My Transferable Skills</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>Java, PHP, Laravel, MySQL, HTML/CSS and Git.</li>
+                <li>Tools: Eclipse, VS Code and XAMPP.</li>
+                <li>SOAP and REST web services, tested with SoapUI and Postman.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Personal Skills</h3>
+            <ul>
+                <li>Communication and teamwork from working as a pharmacy assistant, cashier and digital creator.</li>
+                <li>Leadership as Media and Publicity Exco, Persatuan MINDA UNISZA.</li>
+                <li>Responsibility as a member of the Student Representative Council (Form Six).</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 class="section-title">02. Skills and Gaps Comparison</h2>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>CAREER REQUIREMENT</th>
+                    <th>MY CURRENT CAPABILITY</th>
+                    <th>EVIDENCE</th>
+                    <th>GAP</th>
+                    <th>IMPROVEMENT NEEDED</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Java programming</td>
+                    <td>Intermediate</td>
+                    <td>Labs 2, 3 and 5 (Maven, Tomcat)</td>
+                    <td>Minor</td>
+                    <td>Secure coding practices in Java (input validation)</td>
+                </tr>
+                <tr>
+                    <td>Web services / APIs</td>
+                    <td>Intermediate</td>
+                    <td>SOAP service tested with SoapUI; REST Student API tested with Postman</td>
+                    <td>Moderate: my APIs have no authentication</td>
+                    <td>Add token-based authentication (JWT)</td>
+                </tr>
+                <tr>
+                    <td>Web application development</td>
+                    <td>Intermediate</td>
+                    <td>Web4Life system: login, role-based access, registration with invite code</td>
+                    <td>Minor</td>
+                    <td>Study OWASP Top 10 and review my own code against it</td>
+                </tr>
+                <tr>
+                    <td>Database knowledge</td>
+                    <td>Intermediate</td>
+                    <td>Database subject; Web4Life system using MySQL</td>
+                    <td>Moderate: have not studied how to protect queries and sensitive data</td>
+                    <td>SQL injection prevention (prepared statements), password hashing, protecting sensitive data</td>
+                </tr>
+                <tr>
+                    <td>Front-end integration</td>
+                    <td>Basic to intermediate</td>
+                    <td>Currency Exchange page calling a REST API</td>
+                    <td>Minor</td>
+                    <td>Handle API errors and validate input safely</td>
+                </tr>
+                <tr>
+                    <td>Security testing</td>
+                    <td>Basic</td>
+                    <td>Functional testing only so far</td>
+                    <td>Significant</td>
+                    <td>Learn OWASP ZAP and Burp Suite</td>
+                </tr>
+                <tr>
+                    <td>Networking and TLS</td>
+                    <td>Basic</td>
+                    <td><span class="fill">[add your evidence, or write "none yet"]</span></td>
+                    <td>Significant</td>
+                    <td>Wireshark; how HTTPS/TLS works</td>
+                </tr>
+                <tr>
+                    <td>Teamwork and communication</td>
+                    <td><span class="fill">[your level]</span></td>
+                    <td>Media and Publicity Exco, Persatuan MINDA UNISZA (media content, promotion, publicity, Townhall programme); Student Representative Council (Form Six); work experience</td>
+                    <td><span class="fill">[your gap]</span></td>
+                    <td><span class="fill">[your improvement]</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="section-title">03. My Most Important Gap</h2>
+
+    <div class="career-banner">
+        <h2>No Security Certificate or Real Security Experience Yet</h2>
+        <p>
+            So far I have built and tested functions, but I have not tested
+            whether they can be attacked. My development plan starts with
+            hands-on practice in web security, followed by a recognised
+            credential.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

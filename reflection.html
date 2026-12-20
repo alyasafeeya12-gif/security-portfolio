@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflection | Alya's Portfolio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #100B0D; color: #F3E9E5; line-height: 1.7; }
+
+header { background: #160D11; padding: 25px 8%; border-bottom: 1px solid #542033; }
+.nav-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.logo { color: #C66A83; font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.nav-label { color: #D0BEC2; font-size: 12px; letter-spacing: 3px; }
+.nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.nav-links a { color: #D0BEC2; text-decoration: none; font-size: 11px; padding: 9px 13px; border-radius: 5px; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { background: #721C35; color: white; }
+
+.container { width: 84%; max-width: 1100px; margin: auto; padding: 65px 0; }
+.tag { color: #C66A83; letter-spacing: 4px; font-size: 12px; margin-bottom: 12px; }
+h1 { font-size: 43px; line-height: 1.2; margin-bottom: 18px; }
+h1 span { color: #C66A83; }
+.intro { color: #D0BEC2; max-width: 650px; margin-bottom: 40px; }
+
+.row { display: flex; gap: 22px; align-items: flex-start; margin-bottom: 38px; }
+.num { font-size: 54px; font-weight: bold; color: #721C35; line-height: 1; min-width: 70px; }
+.row h3 { color: #C66A83; font-size: 13px; letter-spacing: 2px; margin-bottom: 6px; }
+.big { color: #F3E9E5; font-size: 22px; line-height: 1.4; }
+.big b { color: #E6A1B2; }
+
+.compare { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: center; margin-top: 8px; }
+.box { border-radius: 12px; padding: 16px 18px; font-size: 15px; }
+.before { background: #1B1216; border: 1px solid #39212A; color: #A9949A; }
+.after { background: #35121F; border: 1px solid #713047; color: #F3E9E5; }
+.box small { display: block; letter-spacing: 3px; font-size: 10px; color: #C66A83; margin-bottom: 4px; }
+.arrow { color: #C66A83; font-size: 26px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.chip { background: #1B1216; border: 1px solid #713047; color: #E6A1B2; border-radius: 30px; padding: 7px 16px; font-size: 13px; }
+
+.career-banner { background: linear-gradient(135deg, #35121F, #1C1015); border: 1px solid #713047; border-radius: 14px; padding: 32px; text-align: center; }
+.career-banner small { color: #C66A83; letter-spacing: 4px; font-size: 11px; }
+.career-banner h2 { color: #E6A1B2; font-size: 26px; margin: 8px 0; }
+.career-banner p { color: #D0BEC2; }
+
+footer { text-align: center; padding: 25px; background: #160D11; color: #A9949A; font-size: 12px; border-top: 1px solid #542033; }
+
+@media(max-width: 700px) {
+    h1 { font-size: 32px; }
+    .container { width: 90%; }
+    .nav-top { flex-direction: column; gap: 10px; }
+    .row { flex-direction: column; gap: 6px; }
+    .compare { grid-template-columns: 1fr; }
+    .arrow { transform: rotate(90deg); text-align: center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html" class="active">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">PERSONAL REFLECTION</p>
+    <h1>My <span>Reflection</span></h1>
+    <p class="intro">Five things I learned, in short.</p>
+
+    <div class="row">
+        <div class="num">01</div>
+        <div>
+            <h3>WHAT I LEARNED ABOUT THE CAREER</h3>
+            <p class="big">Security is not a last step. A Secure Software Developer builds it into the code <b>from the very first line</b>.</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="num">02</div>
+        <div>
+            <h3>HOW MY VIEW OF NETWORK SECURITY CHANGED</h3>
+            <div class="compare">
+                <div class="box before"><small>BEFORE</small>Just firewalls and hacking.</div>
+                <div class="arrow">&rarr;</div>
+                <div class="box after"><small>NOW</small>It lives inside the APIs and logins I build.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="num">03</div>
+        <div>
+            <h3>SKILLS THAT GET ME STARTED</h3>
+            <p class="big">I can already <b>build, test and work with people</b>.</p>
+            <div class="chips">
+                <span class="chip">Java &amp; web services</span>
+                <span class="chip">Laravel &amp; MySQL</span>
+                <span class="chip">Communication</span>
+                <span class="chip">Media &amp; Publicity Exco, MINDA</span>
+                <span class="chip">Sports Exco, CODEX</span>
+                <span class="chip">Student Representative Council</span>
+                <span class="chip">Pharmacy, cashier &amp; digital creator experience</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="num">04</div>
+        <div>
+            <h3>MY BIGGEST GAP</h3>
+            <p class="big">I have built features, but I have never tried to <b>break them</b>. No security certificate or hands-on experience yet.</p>
+        </div>
+    </div>
+
+    <div class="career-banner">
+        <small>05 &middot; MY FIRST COMMITMENT</small>
+        <h2>January 2027</h2>
+        <p>Start the PortSwigger Web Security Academy path and learn to find weaknesses myself.</p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

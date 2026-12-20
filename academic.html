@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Background | Alya's Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #100B0D;
+    color: #F3E9E5;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+nav {
+    background: #160D11;
+    padding: 20px 6%;
+    border-bottom: 1px solid #4A101F;
+}
+
+.nav-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    color: #C99BA6;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-label {
+    color: #A9949A;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+}
+
+.nav-links a {
+    color: #E8DCDD;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 11px 13px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #721C35;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.container {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 0 25px;
+}
+
+.heading {
+    margin-bottom: 40px;
+}
+
+.heading h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 55px);
+    color: #F3E9E5;
+    margin-bottom: 15px;
+}
+
+.heading h1 span {
+    color: #A83D59;
+}
+
+.heading p {
+    color: #BCAEB2;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.line {
+    width: 60px;
+    height: 3px;
+    background: #A83D59;
+    margin: 20px 0;
+}
+
+/* CARDS */
+.section-title {
+    color: #C18A99;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1D1318;
+    border: 1px solid #48202D;
+    border-left: 3px solid #721C35;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-left-color: #C18A99;
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    color: #C18A99;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #D0BEC2;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-box {
+    background: #1D1318;
+    border: 1px solid #48202D;
+    padding: 24px;
+    border-radius: 5px;
+}
+
+.info-box h3 {
+    color: #C18A99;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.info-box p {
+    color: #D0BEC2;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #A9949A;
+    border-top: 1px solid #35141F;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+        padding: 9px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY PERSONAL E-PORTFOLIO</div>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html" class="active">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html">EVIDENCE</a>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="container">
+
+    <div class="heading">
+        <h1>Academic <span>Background.</span></h1>
+        <div class="line"></div>
+        <p>
+            My educational journey, computing interests
+            and future career direction.
+        </p>
+    </div>
+
+    <!-- EDUCATION -->
+    <h2 class="section-title">01 / Education</h2>
+
+    <div class="card">
+        <h3>Universiti Sultan Zainal Abidin (UniSZA)</h3>
+
+        <p>
+            <strong>Programme:</strong>
+            Bachelor of Computer Science
+            (Internet Computing)
+        </p>
+
+        <p>
+            <strong>Field:</strong>
+            Computer Science
+        </p>
+
+        <p>
+            <strong>Academic Focus:</strong>
+            Internet Computing and Computer Network Security.
+        </p>
+    </div>
+
+    <!-- INTERESTS -->
+    <h2 class="section-title">02 / Computing Interests</h2>
+
+    <div class="grid">
+
+        <div class="info-box">
+            <h3>Web Development</h3>
+            <p>
+                Interested in developing websites and
+                understanding how web applications work.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>Cybersecurity</h3>
+            <p>
+                Interested in protecting computer systems,
+                applications and digital information
+                from security threats.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>Software Development</h3>
+            <p>
+                Interested in programming, designing
+                and developing useful software applications.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>Network Security</h3>
+            <p>
+                Interested in understanding network
+                protection, secure communication and
+                potential cyber threats.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- SKILLS -->
+    <br><br>
+    <h2 class="section-title">03 / Existing Skills</h2>
+
+    <div class="card">
+        <h3>Technical Skills</h3>
+        <p>
+            • HTML and CSS<br>
+            • Basic PHP programming<br>
+            • Database fundamentals<br>
+            • Basic web development
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Personal Skills</h3>
+        <p>
+            • Problem-solving<br>
+            • Teamwork and collaboration<br>
+            • Communication<br>
+            • Willingness to learn new technologies
+        </p>
+    </div>
+
+    <!-- CAREER DIRECTION -->
+    <br>
+    <h2 class="section-title">04 / Career Direction</h2>
+
+    <div class="card">
+        <h3>My Career Aspiration</h3>
+
+        <p>
+            My initial career aspiration is to become
+            a <strong>Secure Software Developer</strong>.
+            I am interested in combining software development
+            knowledge with network security to develop
+            applications that are reliable and secure.
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+</body>
+</html>

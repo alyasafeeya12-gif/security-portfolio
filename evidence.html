@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evidence & References | Alya's Portfolio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #100B0D; color: #F3E9E5; line-height: 1.7; }
+
+header { background: #160D11; padding: 25px 8%; border-bottom: 1px solid #542033; }
+.nav-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+.logo { color: #C66A83; font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.nav-label { color: #D0BEC2; font-size: 12px; letter-spacing: 3px; }
+.nav-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+.nav-links a { color: #D0BEC2; text-decoration: none; font-size: 11px; padding: 9px 13px; border-radius: 5px; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { background: #721C35; color: white; }
+
+.container { width: 84%; max-width: 1100px; margin: auto; padding: 65px 0; }
+.tag { color: #C66A83; letter-spacing: 4px; font-size: 12px; margin-bottom: 12px; }
+h1 { font-size: 43px; line-height: 1.2; margin-bottom: 18px; }
+h1 span { color: #C66A83; }
+.intro { color: #D0BEC2; max-width: 650px; margin-bottom: 35px; }
+
+.section-title { color: #E6A1B2; font-size: 22px; margin: 35px 0 15px; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 720px; border-collapse: collapse; background: #1B1216; border: 1px solid #39212A; font-size: 14px; }
+th { background: #721C35; color: white; text-align: left; padding: 12px; font-size: 12px; letter-spacing: 1px; }
+td { padding: 12px; border-top: 1px solid #39212A; color: #D0BEC2; vertical-align: top; }
+td:first-child { color: #E6A1B2; font-weight: bold; }
+td a { color: #E6A1B2; }
+
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card { background: #1B1216; border: 1px solid #39212A; border-radius: 12px; padding: 22px; transition: 0.3s; }
+.card:hover { border-color: #713047; }
+.card h3 { color: #C66A83; font-size: 12px; letter-spacing: 2px; margin-bottom: 12px; }
+.card h4 { color: #F3E9E5; font-size: 17px; margin-bottom: 8px; }
+.card p, .card li { color: #D0BEC2; }
+.card ul { list-style: none; }
+.card li { padding-left: 20px; position: relative; margin-bottom: 4px; }
+.card li::before { content: "\25B8"; color: #C66A83; position: absolute; left: 0; }
+.card a { color: #E6A1B2; }
+.card .sec { margin-top: 10px; font-size: 13px; color: #A9949A; }
+.card .sec b { color: #C66A83; letter-spacing: 2px; font-size: 11px; }
+
+.type { display: inline-block; background: #35121F; border: 1px solid #713047; color: #E6A1B2; font-size: 10px; letter-spacing: 2px; padding: 3px 12px; border-radius: 20px; margin-bottom: 10px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: #100B0D; border: 1px solid #713047; color: #E6A1B2; border-radius: 30px; padding: 5px 14px; font-size: 13px; }
+
+.career-banner { background: linear-gradient(135deg, #35121F, #1C1015); border: 1px solid #713047; border-radius: 14px; padding: 28px 30px; }
+.career-banner small { color: #C66A83; letter-spacing: 3px; font-size: 11px; }
+.career-banner p { color: #D0BEC2; margin-top: 6px; }
+
+/* GALLERY */
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 18px; }
+.shot { background: #100B0D; border: 1px dashed #713047; border-radius: 10px; padding: 8px; }
+.shot small { display: block; color: #A9949A; font-size: 11px; margin-top: 4px; text-align: center; }
+.shot img, .gallery img { width: 100%; height: 130px; object-fit: cover; border-radius: 8px; border: 1px solid #39212A; cursor: zoom-in; transition: 0.3s; display: block; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; margin-top: 12px; }
+.gallery img { height: 90px; }
+.shot img:hover, .gallery img:hover { border-color: #C66A83; transform: scale(1.04); }
+.missing { display: flex; align-items: center; justify-content: center; min-height: 90px; padding: 8px; border: 1px dashed #713047; border-radius: 8px; color: #A9949A; font-size: 11px; text-align: center; word-break: break-all; }
+
+.lightbox { position: fixed; inset: 0; background: rgba(16, 11, 13, 0.94); display: none; align-items: center; justify-content: center; z-index: 99; cursor: zoom-out; padding: 20px; }
+.lightbox.on { display: flex; }
+.lightbox img { max-width: 100%; max-height: 90vh; border-radius: 10px; border: 2px solid #C66A83; }
+
+.refs { counter-reset: r; list-style: none; }
+.refs li { counter-increment: r; padding-left: 36px; position: relative; margin-bottom: 14px; }
+.refs li::before { content: counter(r); position: absolute; left: 0; top: 0; color: #721C35; font-size: 22px; font-weight: bold; }
+
+.fill { background: #4A2A12; color: #FFD9A0; padding: 0 4px; border-radius: 3px; }
+
+footer { text-align: center; padding: 25px; background: #160D11; color: #A9949A; font-size: 12px; border-top: 1px solid #542033; }
+
+@media(max-width: 700px) {
+    h1 { font-size: 32px; }
+    .container { width: 90%; }
+    .nav-top { flex-direction: column; gap: 10px; }
+    .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-top">
+        <div class="logo">E-PORTFOLIO</div>
+        <div class="nav-label">MY CAREER PORTFOLIO</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="academic.html">ACADEMIC</a>
+        <a href="career.html">CAREERS</a>
+        <a href="selected-career.html">SELECTED CAREER</a>
+        <a href="future-prospects.html">FUTURE</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="development.html">DEVELOPMENT PLAN</a>
+        <a href="reflection.html">REFLECTION</a>
+        <a href="evidence.html" class="active">EVIDENCE</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <p class="tag">PROOF &amp; SOURCES</p>
+    <h1>Evidence &amp; <span>References</span></h1>
+    <p class="intro">Real job advertisements, my own projects and the sources behind this portfolio. Click any image to enlarge it.</p>
+
+    <!-- 01 JOB ADS -->
+    <h2 class="section-title">01. Job Advertisements</h2>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr><th>COMPANY</th><th>JOB TITLE</th><th>LINK</th><th>DATE ACCESSED</th><th>KEY REQUIREMENTS I FOUND</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Bybit</td>
+                    <td>Security Software Engineer (DevSecOps)</td>
+                    <td><a href="https://job-boards.eu.greenhouse.io/bybit/jobs/4948720101" target="_blank">View ad</a></td>
+                    <td>14 Dec 2026</td>
+                    <td><span class="fill">[write what it asks for]</span></td>
+                </tr>
+                <tr>
+                    <td>Mintel</td>
+                    <td>Application Security Engineer II</td>
+                    <td><a href="https://www.mintel.com/job/8069343" target="_blank">View ad</a></td>
+                    <td>14 Dec 2026</td>
+                    <td><span class="fill">[write what it asks for]</span></td>
+                </tr>
+                <tr>
+                    <td>Telekom Malaysia R&amp;D</td>
+                    <td>Junior / Senior Security Engineer</td>
+                    <td><a href="https://my.hiredly.com/jobs/jobs-malaysia-telekom-malaysia-job-junior-senior-security-engineer" target="_blank">View ad</a></td>
+                    <td>14 Dec 2026</td>
+                    <td><span class="fill">[write what it asks for]</span></td>
+                </tr>
+                <tr>
+                    <td>MIMOS</td>
+                    <td>IT Security Engineer</td>
+                    <td><a href="https://www.mimos.my/it-security-engineer/" target="_blank">View ad</a></td>
+                    <td>14 Dec 2026</td>
+                    <td><span class="fill">[write what it asks for]</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="shots">
+        <div class="shot"><img src="images/bybit-ad.png" alt="Bybit job advertisement"><small>Bybit</small></div>
+        <div class="shot"><img src="images/mintel-ad.png" alt="Mintel job advertisement"><small>Mintel</small></div>
+        <div class="shot"><img src="images/tm-ad.png" alt="Telekom Malaysia job advertisement"><small>Telekom Malaysia</small></div>
+        <div class="shot"><img src="images/mimos-ad.png" alt="MIMOS job advertisement"><small>MIMOS</small></div>
+    </div>
+
+    <!-- 02 INDUSTRY -->
+    <h2 class="section-title">02. Industry Information</h2>
+
+    <div class="career-banner">
+        <small>MALAYSIA ICT JOB MARKET</small>
+        <p>Data from Jobstreet by SEEK, reported by The Edge Malaysia, shows ICT job postings grew by nearly 25% year-on-year in 2025. Employers want technical skills together with analytical thinking, problem solving and communication.</p>
+    </div>
+
+    <!-- 03 PROJECTS -->
+    <h2 class="section-title">03. My Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="type">WEB APPLICATION</span>
+            <h4>Boutique &amp; Rental Dress System</h4>
+            <p>A web application for managing a boutique and dress rentals.</p>
+            <div class="chips" style="margin-top:10px;"><span class="fill">[tech used]</span></div>
+            <p class="sec"><b>SECURITY LESSON</b><br><span class="fill">[e.g. login, customer data or payment handling]</span></p>
+            <div class="gallery">
+                <img src="images/webapp.jpg" alt="Boutique and rental dress system, screen 1">
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="type">MOBILE APPLICATION</span>
+            <h4>Smart Primary Classroom System</h4>
+            <p>A mobile application for a smart primary classroom.</p>
+            <div class="chips" style="margin-top:10px;"><span class="fill">[tech used]</span></div>
+            <p class="sec"><b>SECURITY LESSON</b><br><span class="fill">[e.g. user accounts or protecting student data]</span></p>
+            <div class="gallery">
+                <img src="images/classroom-1.png" alt="Smart Primary Classroom app, screen 1">
+                <img src="images/classroom-2.png" alt="Smart Primary Classroom app, screen 2">
+                <img src="images/classroom-3.png" alt="Smart Primary Classroom app, screen 3">
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="type">IOT PROJECT</span>
+            <h4>Smart Vehicle Alert System for Children</h4>
+            <p>An IoT system that sends an alert to protect children in a vehicle.</p>
+            <div class="chips" style="margin-top:10px;"><span class="fill">[sensors and board used]</span></div>
+            <p class="sec"><b>SECURITY LESSON</b><br><span class="fill">[e.g. how the alert is sent over the network]</span></p>
+            <div class="gallery">
+                <img src="images/iot-1.jpg" alt="Smart Vehicle Alert System, device">
+                <img src="images/iot-2.jpg" alt="Smart Vehicle Alert System, circuit">
+                <img src="images/iot-3.jpg" alt="Smart Vehicle Alert System, alert example">
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="type">WEB SERVICES</span>
+            <h4>SOAP &amp; REST Labs</h4>
+            <p>SOAP service (JAX-WS) tested with SoapUI, and REST Student API (Jersey) tested with Postman.</p>
+            <p class="sec"><b>SECURITY LESSON</b><br>My API had no authentication, which taught me why APIs need it.</p>
+            <div class="gallery">
+                <img src="images/lab-soap.png" alt="SOAP service tested with SoapUI">
+                <img src="images/lab-rest.png" alt="REST API tested with Postman">
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="type">WEB APPLICATION</span>
+            <h4>Web4Life System</h4>
+            <p>Laravel and MySQL system with student and lecturer roles and role-based access.</p>
+            <p class="sec"><b>SECURITY LESSON</b><br>Role-based access makes sure each user only sees their own functions.</p>
+            <div class="gallery">
+                <img src="images/web4life-1.png" alt="Web4Life system, screen 1">
+                <img src="images/web4life-2.png" alt="Web4Life system, screen 2">
+            </div>
+        </div>
+
+        <div class="card">
+            <span class="type">WEB PAGE</span>
+            <h4>Currency Exchange Page</h4>
+            <p>A page that calls a REST API to convert between currencies.</p>
+            <div class="gallery">
+                <img src="images/currency-1.png" alt="Currency Exchange page">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 04 LEADERSHIP -->
+    <h2 class="section-title">04. Leadership &amp; Experience</h2>
+
+    <div class="card">
+        <div class="chips">
+            <span class="chip">Media &amp; Publicity Exco, Persatuan MINDA UNISZA</span>
+            <span class="chip">Sports Exco, Persatuan CODEX, UniSZA</span>
+            <span class="chip">Student Representative Council (Form Six)</span>
+            <span class="chip">Pharmacy assistant, cashier, digital creator</span>
+        </div>
+        <div class="gallery">
+            <img src="images/leadership-minda.jpg" alt="Media and Publicity Exco, MINDA">
+            <img src="images/leadership-codex.jpg" alt="Sports Exco, CODEX">
+            <img src="images/leadership-mpp.jpg" alt="Student Representative Council">
+        </div>
+    </div>
+
+    <!-- 05 PROFILE -->
+    <h2 class="section-title">05. Profile &amp; Certificates</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>MY PROFILES</h3>
+            <ul>
+                <li>CV: <span class="fill">[link]</span></li>
+                <li>LinkedIn: <span class="fill">[link]</span></li>
+                <li>GitHub: <span class="fill">[link]</span></li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>CERTIFICATES &amp; AWARDS</h3>
+            <ul>
+                <li>Dean's List <span class="fill">[add semester]</span></li>
+                <li><span class="fill">[other certificates, or "none yet, see my development plan"]</span></li>
+            </ul>
+            <div class="gallery">
+                <img src="images/deans-list.png" alt="Dean's List certificate">
+            </div>
+        </div>
+    </div>
+
+    <!-- 06 REFERENCES -->
+    <h2 class="section-title">06. References</h2>
+
+    <div class="card">
+        <ol class="refs">
+            <li>OWASP Foundation. (2025). <em>OWASP Top 10</em>. <a href="https://owasp.org/Top10/2025/" target="_blank">https://owasp.org/Top10/2025/</a></li>
+            <li>OWASP Foundation. <em>OWASP Developer Guide</em>. <a href="https://devguide.owasp.org/" target="_blank">https://devguide.owasp.org/</a></li>
+            <li>National Institute of Standards and Technology. <em>Cybersecurity Framework</em>. <a href="https://www.nist.gov/cyberframework" target="_blank">https://www.nist.gov/cyberframework</a></li>
+            <li>PortSwigger. <em>Web Security Academy</em>. <a href="https://portswigger.net/web-security" target="_blank">https://portswigger.net/web-security</a></li>
+            <li>The Edge Malaysia. (2026). <span class="fill">[article title]</span>. <a href="https://theedgemalaysia.com/node/791561" target="_blank">https://theedgemalaysia.com/node/791561</a></li>
+        </ol>
+    </div>
+
+</main>
+
+<footer>
+    CSA30203 | SPECIAL TOPICS IN COMPUTER NETWORK SECURITY
+</footer>
+
+<div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+<script>
+var box = document.getElementById('lightbox');
+var big = box.querySelector('img');
+
+document.querySelectorAll('.gallery img, .shot img').forEach(function (img) {
+    // Show the expected file name if the image is missing
+    function showMissing() {
+        var note = document.createElement('div');
+        note.className = 'missing';
+        note.textContent = 'Add: ' + img.getAttribute('src');
+        img.replaceWith(note);
+    }
+    img.addEventListener('error', showMissing);
+    if (img.complete && img.naturalWidth === 0) showMissing();
+
+    // Click an image to enlarge it
+    img.addEventListener('click', function () {
+        big.src = img.src;
+        big.alt = img.alt;
+        box.classList.add('on');
+    });
+});
+box.addEventListener('click', function () { box.classList.remove('on'); });
+</script>
+
+</body>
+</html>
